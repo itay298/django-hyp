@@ -11,20 +11,13 @@
 ## הרצה מהירה (סביבת סימולציה מקומית)
 
 ```bash
-# 1. יצירת סביבה והתקנת הספרייה במצב עריכה (Editable)
 uv venv
 source .venv/bin/activate
 uv pip install -e .
-
-# 2. יצירת מיגרציות והכנת בסיס הנתונים של הדמו
 cd demo_project
 python manage.py makemigrations django_hyp
 python manage.py migrate
-
-# 3. הרצת בדיקות היחידה של הספרייה
 python manage.py test django_hyp
-
-# 4. הפעלת שרת הדמו
 python manage.py runserver
 ```
 
