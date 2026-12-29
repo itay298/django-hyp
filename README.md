@@ -1,12 +1,8 @@
 # django-hyp
 
-ספריית Python / Django לאינטגרציית סליקה מול **HYP (YaadPay)** המותאמת גם לאפליקציית חנות יחידה וגם לארכיטקטורת **Multi-Tenant SaaS** (למשל שילוב עם django CMS ו-Saleor).
+ספריית Python / Django לאינטגרציית סליקה מול **HYP (YaadPay)** המותאמת גם לאפליקציית חנות יחידה וגם לארכיטקטורת.
 
-החבילה כוללת:
-- **`django_hyp/`**: הספרייה הניתנת להתקנה (`HypClient`, `HypConfig`, `HypTransaction`, סיגנלים, Views מובנים ל-Callbacks ובדיקות יחידה).
-- **`demo_project/`**: פרויקט Django מלא לבדיקה מקומית, כולל **סימולטור Mock HYP** מובנה שמדמה את התהליך המלא (`SIGN` → דף תשלום → `VERIFY`).
 
----
 
 ## הרצה מהירה (סביבת סימולציה מקומית)
 
