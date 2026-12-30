@@ -162,10 +162,10 @@ For callbacks, subclass the callback views and override `get_hyp_config(self, re
 More details are in the `docs/` folder:
 
 - [Installation](#docsinstallationmd)
-- [Configuration](docs/configuration.md)
-- [Usage](docs/usage.md)
-- [Multi-tenant setup](docs/multi-tenant.md)
-- [API reference](docs/api-reference.md)
+- [Configuration](#docsconfigurationmd)
+- [Usage](#docsusagemd)
+- [Multi-tenant setup](#docsmulti-tenantmd)
+- [API reference](#docsapi-referencemd)
 
 ## Security and PCI DSS
 
